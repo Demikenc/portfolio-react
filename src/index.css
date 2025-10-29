@@ -3,4 +3,6 @@
 @tailwind utilities;
 
 :root { color-scheme: light; }
+html { scroll-behavior: smooth; }
 html, body, #root { height: 100%; }
+body { @apply bg-[#f5f7ff] text-zinc-900 font-ui; }
